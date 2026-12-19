@@ -24,3 +24,9 @@
   creating the directory if needed. No network, no dependencies.
 - Verified by running twice into separate output dirs and `cmp`-ing the
   results (byte-identical), plus a character-count check against the gate.
+- Revision (kit check `thinking_revised`): `main.ts` rewritten in two
+  separate write steps (drafts 1–10, then drafts 11–20 plus winner
+  rationale and code), keeping all 20 annotated drafts and the exact
+  same 107-character output line. Re-verified by running twice into
+  separate output dirs and `cmp`-ing the results (byte-identical,
+  exact-string assert passed). No bundle/submit in this revision step.
